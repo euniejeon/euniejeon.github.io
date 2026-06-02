@@ -10,6 +10,6 @@ redirect_from:
 
 Research
 ======
-My research interests lie at the intersection of AI, computer vision, and generative modeling, with a focus on multimodal generative AI across images, videos, and 3D/4D representations, and extending to human-centric understanding and synthesis involving reconstruction, motion, and interaction.
+My research interests focus on multimodal generative AI for visual and 3D/4D representations, extending toward humancentric understanding and synthesis.
 
 {% include publications.html %}
