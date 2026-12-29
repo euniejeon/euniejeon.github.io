@@ -1,15 +1,15 @@
 - title: "Composing from Atoms: Interleaved SFT-RL with Atomic-Length Rollouts for Compositional VLA Manipulation"
+  authors: "J. H. Jang*, <b>Suh Yoon Jeon*</b>, H. Cho, C. Lee, Y. H. Seo, Y. Hwang, D. Shin, S. Y. Chun"
   venue: "Under review"
   image: "images/research/comfa.png"
 
 - title: "Unified Stereo Audio-Video Generation and Re-rendering under Camera Motion"
+  authors: "J. H. Jang*, <b>Suh Yoon Jeon*</b>, C. Lee*, J. J. Kim, S. Y. Chun"
   venue: "Under review"
   image: "images/research/usaver.png"
 
 - title: "Atomic-to-Composite Distillation via Task-Wise Progress Potentials and Hidden-State Alignment in Vision-Language-Action Models"
-  authors: "<b>Suh Yoon Jeon*</b><sup>1</sup>, Ji Ha Jang*<sup>1</sup>, Hyunjin Cho<sup>1</sup>, Chaeeun Lee<sup>1</sup>, YongHyeok Seo<sup>2,3</sup>, Yuhyeon Hwang<sup>3</sup>, Dongin Shin<sup>3</sup>, Se Young Chun<sup>1</sup>"
-  affiliations: "<sup>1</sup>Seoul National University, <sup>2</sup>Korea University, <sup>3</sup>Korea Electronics Technology Institute (KETI)"
-  notes: "*Equal contribution"
+  authors: "<b>Suh Yoon Jeon*</b>, J. H. Jang*, H. Cho, C. Lee, Y. H. Seo, Y. Hwang, D. Shin, S. Y. Chun"
   venue: "ICLR 2027"
   image: "images/research/atlas.png"
   buttons:
@@ -21,9 +21,7 @@
       link: "https://github.com/euniejeon/atlas-code"
 
 - title: "FreeID: Calibrating Attention for Identity Preservation in Image-conditioned T2I Models"
-  authors: "Wongi Jeong*<sup>1</sup>, Seunggyu Lee*<sup>1</sup>, <b>Suh Yoon Jeon*</b><sup>1</sup>, Kyungryeol Lee*<sup>1</sup>, Se Young Chun†<sup>1,2</sup>"
-  affiliations: "<sup>1</sup>Dept. of Electrical and Computer Engineering, <sup>2</sup>INMC &amp; IPAI, Seoul National University"
-  notes: "*Equal contribution, †Corresponding author"
+  authors: "W. Jeong*, S. Lee*, <b>Suh Yoon Jeon*</b>, K. Lee*, S. Y. Chun"
   venue: "ICLR 2027"
   image: "images/research/freeid.gif"
   buttons:
@@ -35,7 +33,7 @@
       link: "https://github.com/euniejeon/FreeID"
 
 - title: "HUG3D: Human Group-Aware 3D Reconstruction from a Single Image with Physical Interaction"
-  authors: "G. Kim*, J. J. Kim*, <b>Suh Yoon Jeon*</b>, J. Park, S. Y. Chun (*co-first authors)"
+  authors: "G. Kim*, J. J. Kim*, <b>Suh Yoon Jeon*</b>, J. Park, S. Y. Chun"
   venue: "CVPR 2026 <b>Highlight</b>"
   image: "images/research/hug3d.gif"
   buttons:
@@ -46,7 +44,7 @@
 
 
 - title: "PersonaCraft: Personalized and Controllable Full-Body Multi-Human Scene Generation Using Occlusion-Aware 3D-Conditioned Diffusion"
-  authors: "G. Kim*, <b>Suh Yoon Jeon*</b>, S. Lee, S. Y. Chun (*co-first)"
+  authors: "G. Kim*, <b>Suh Yoon Jeon*</b>, S. Lee, S. Y. Chun"
   venue: "ICCV 2025"
   image: "images/research/personacraft.gif"
   buttons:

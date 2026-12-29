@@ -4,8 +4,8 @@
   
       <!-- 썸네일 -->
       {% if pub.image %}
-      <div class="project-thumb" style="flex:0 0 220px; margin-right:1.2rem;">
-        <img src="{{ pub.image | relative_url }}" alt="{{ pub.title }}" style="border-radius:8px; width:100%; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
+      <div class="project-thumb" style="flex:0 0 min(220px, 35%); margin-right:1.2rem;">
+        <img src="{{ pub.image | relative_url }}" alt="{{ pub.title }}" style="display:block; width:100%; height:auto; aspect-ratio:22/15; object-fit:contain; object-position:center; background:white; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
       </div>
       {% endif %}
   
@@ -14,9 +14,6 @@
         <h3 style="margin-top:0; margin-bottom:0.3rem;">{{ pub.title }}</h3>
         {% if pub.authors %}
         <p style="margin-bottom:0.3rem;">{{ pub.authors }}</p>
-        {% endif %}
-        {% if pub.affiliations %}
-        <p style="margin-bottom:0.3rem;"><small>{{ pub.affiliations }}<br>{{ pub.notes }}</small></p>
         {% endif %}
         <p style="font-style:italic; font-weight:500; color:#666; margin-bottom:0.5rem;">{{ pub.venue }}</p>
 
