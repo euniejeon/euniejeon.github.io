@@ -10,6 +10,6 @@ redirect_from:
 
 Research
 ======
-My research interests focus on multimodal generative AI for visual and 3D/4D representations, extending toward humancentric understanding and synthesis.
+My research interests focus on **multimodal learning**, exploring how models can learn, align, and compose information across modalities. My interests extend to generative modeling and learning strategies for visual and 3D generation, audio-visual synthesis, and vision-language-action learning.
 
 {% include publications.html %}
