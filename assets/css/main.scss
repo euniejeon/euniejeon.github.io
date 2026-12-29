@@ -101,7 +101,7 @@
     }
 
     a {
-      color: #176e80;
+      color: #263e64;
 
       &:hover, &:focus-visible {
         text-decoration: underline;
@@ -114,5 +114,5 @@
 }
 
 html[data-theme="dark"] .projects-container .project-links a {
-  color: #82d5e5;
+  color: #b4c9ed;
 }
