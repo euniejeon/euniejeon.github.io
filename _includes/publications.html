@@ -12,7 +12,12 @@
       <!-- 텍스트 -->
       <div class="project-info" style="flex:1;">
         <h3 style="margin-top:0; margin-bottom:0.3rem;">{{ pub.title }}</h3>
+        {% if pub.authors %}
         <p style="margin-bottom:0.3rem;">{{ pub.authors }}</p>
+        {% endif %}
+        {% if pub.affiliations %}
+        <p style="margin-bottom:0.3rem;"><small>{{ pub.affiliations }}<br>{{ pub.notes }}</small></p>
+        {% endif %}
         <p style="font-style:italic; font-weight:500; color:#666; margin-bottom:0.5rem;">{{ pub.venue }}</p>
 
   
@@ -20,10 +25,16 @@
         {% if pub.buttons %}
         <div class="buttons" style="margin-top:0.4rem;">
           {% for button in pub.buttons %}
-          {% if button.type == "pdf" %}
+          {% if button.type == "paper" %}
+          <a class="btn btn--small" href="{{ button.link }}">Paper</a>
+          {% elsif button.type == "pdf" %}
           <a class="btn btn--small" href="{{ button.link }}">PDF</a>
           {% elsif button.type == "project" %}
+          {% if button.link and button.link != empty %}
           <a class="btn btn--small" href="{{ button.link }}">Project page</a>
+          {% else %}
+          <span class="btn btn--small" aria-disabled="true" style="opacity:0.65; cursor:default;">Project page (Coming soon)</span>
+          {% endif %}
           {% elsif button.type == "code" %}
           <a class="btn btn--small" href="{{ button.link }}">Code</a>
           {% endif %}
